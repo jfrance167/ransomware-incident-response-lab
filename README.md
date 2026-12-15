@@ -6,7 +6,7 @@ This defensive-security lab detects and correlates a modeled ransomware attack c
 
 | Focus | Evidence | Scope |
 | --- | --- | --- |
-| Correlate a modeled ransomware chain and compare a benign control | [Lab results](LAB_REPORT.md) · [Incident report](reports/ransomware-incident-report.md) · [Benign control](reports/benign-control-report.md) | Inert synthetic telemetry; no malware execution or endpoint containment |
+| Correlate a modeled ransomware chain and compare a benign control | [Lab results](LAB_REPORT.md) · [Incident report](reports/ransomware-incident-report.md) · [Benign control](reports/benign-control-report.md) | Inert synthetic telemetry only. The lab performs no endpoint containment. |
 
 ### Workflow
 
@@ -92,3 +92,6 @@ ransomware-incident-response-lab/
 
 Follow the setup and safety boundaries above before running or deploying any code.
 
+## License
+
+Original contributions are licensed under [MIT](LICENSE). See [licensing scope](LICENSING.md) for third-party exclusions.
